@@ -1,7 +1,7 @@
 {
   "name": "typestache",
   "type": "module",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "A mustache parser in tarsec.",
   "homepage": "https://github.com/egonSchiele/typestache",
   "scripts": {
@@ -25,18 +25,21 @@
     }
   },
   "types": "./dist/lib/index.d.ts",
+  "engines": {
+    "node": ">=20"
+  },
   "keywords": [
     "parser",
     "mustache"
   ],
   "license": "ISC",
   "dependencies": {
-    "@types/node": "^22.9.1",
-    "commander": "^14.0.0",
-    "tarsec": "^0.0.18",
-    "typescript": "^5.6.3"
+    "tarsec": "^0.0.18"
   },
   "devDependencies": {
+    "@types/node": "^26.1.2",
+    "commander": "^15.0.0",
+    "typescript": "^7.0.2",
     "vitest": "^2.1.5"
   }
 }
